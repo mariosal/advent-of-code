@@ -1,7 +1,9 @@
 # frozen_string_literal: true
 
 def solution
-  input = File.read('input02.txt').split("\n").flat_map { |line| line.split(',') }.map { |range| range.split('-').map(&:to_i) }
+  input = File.read('input02.txt').split("\n").flat_map { |line|
+    line.split(',')
+  }.map { |range| range.split('-').map(&:to_i) }
 
   pp invalid_ids(input, method(:repeated1?)).sum
   pp invalid_ids(input, method(:repeated2?)).sum
@@ -11,7 +13,7 @@ def repeated1?(num)
   num = num.to_s
   n = num.size
 
-  n.even? && num[0..(n / 2 - 1)] == num[(n / 2)..-1]
+  n.even? && num[0..((n / 2) - 1)] == num[(n / 2)..]
 end
 
 def repeated2?(num)
