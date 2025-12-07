@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def find(grid, char)
   (0...grid.size).each do |y|
     (0...grid[y].size).each do |x|

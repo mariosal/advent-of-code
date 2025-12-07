@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution
   input = File.read('input02.txt').split("\n").flat_map { |line|
     line.split(',')

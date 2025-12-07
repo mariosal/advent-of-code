@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution
   input = File.read('input01.txt').split("\n").map { |line| [line[0] == 'R' ? 1 : -1, line[1..].to_i] }
 

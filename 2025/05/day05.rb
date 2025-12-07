@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution
   ranges, availables = File.read('input05.txt').split("\n\n")
 

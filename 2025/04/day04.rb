@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution
   grid = File.read('input04.txt').split("\n").map(&:chars)
 

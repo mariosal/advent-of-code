@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution1
   rows = File.read('input06.txt').split("\n").map(&:split)
 

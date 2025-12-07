@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 def solution
   banks = File.read('input03.txt').split("\n").map { |line| line.chars.map(&:to_i) }
 
