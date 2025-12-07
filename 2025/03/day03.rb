@@ -3,8 +3,8 @@
 def solution
   banks = File.read('input03.txt').split("\n").map { |line| line.chars.map(&:to_i) }
 
-  pp banks.sum { |bank| joltage(bank, 2) }
-  pp banks.sum { |bank| joltage(bank, 12) }
+  pp(banks.sum { |bank| joltage(bank, 2) })
+  pp(banks.sum { |bank| joltage(bank, 12) })
 end
 
 def joltage(bank, digits, index = 0)

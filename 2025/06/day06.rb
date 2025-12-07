@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 def solution1
-  rows = File.read('input06.txt').split("\n").map { |r| r.split(' ') }
+  rows = File.read('input06.txt').split("\n").map(&:split)
 
   operators = rows[-1]
 
@@ -29,14 +29,14 @@ def solution2
     operand = row[0..-2].join.to_i
     operands << operand
 
-    if row[-1] != ' '
-      total += operands.reduce do |acc, operand|
-        acc.send(row[-1], operand)
-      end
+    next if row[-1] == ' '
 
-      operands = []
-      in_progress = false
+    total += operands.reduce do |acc, operand|
+      acc.send(row[-1], operand)
     end
+
+    operands = []
+    in_progress = false
   end
 
   pp total
